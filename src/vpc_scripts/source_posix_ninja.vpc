@@ -17,7 +17,7 @@ $Macro NINJA_WARN_FLAGS_C \
     "-Wformat -Wformat-security"
 
 // C++ Warnings
-$Macro NINJA_WARN_FLAGS_CXX "-Wno-overloaded-virtual -Wno-placement-new -Wno-c++20-compat -Wno-mismatched-new-delete -Wno-class-memaccess -Wno-conversion-null -Wno-invalid-offsetof -Wno-reorder "
+$Macro NINJA_WARN_FLAGS_CXX "-Wno-overloaded-virtual -Wno-placement-new -Wno-mismatched-new-delete -Wno-class-memaccess -Wno-conversion-null -Wno-invalid-offsetof -Wno-reorder "
 
 $Macro NINJA_C_DEV_FLAGS			"-fstack-protector -fcf-protection"	[$DEVELOPMENT_ONLY && $LINUX64]
 $Macro NINJA_C_DEV_FLAGS			" "									[!$DEVELOPMENT_ONLY || !$LINUX64]
@@ -35,7 +35,7 @@ $Macro NINJA_C_FLAGS_COMMON			"$NINJA_WARN_FLAGS_C $NINJA_C_DEV_FLAGS " \
 $Macro NINJA_C_FLAGS				"$NINJA_C_FLAGS_COMMON"
 
 // C++ aggregated flags
-$Macro NINJA_CXX_FLAGS				"$NINJA_C_FLAGS_COMMON $NINJA_WARN_FLAGS_CXX -std=c++11 -I/usr/include/freetype2"
+$Macro NINJA_CXX_FLAGS				"$NINJA_C_FLAGS_COMMON $NINJA_WARN_FLAGS_CXX -std=c++20 -I/usr/include/freetype2"
 
 // C++ PCH flags
 $Macro NINJA_CXX_PCH_FLAGS			"-Winvalid-pch"
