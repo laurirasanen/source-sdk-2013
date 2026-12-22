@@ -66,9 +66,9 @@ $Configuration
 	{
 		$NinjaUseAbsolutePaths			"no"
 
-		$NinjaCC						"gcc-14"
-		$NinjaCXX						"g++-14"
-		$NinjaLinker					"g++-14"
+		$NinjaCC						"gcc"
+		$NinjaCXX						"g++"
+		$NinjaLinker					"g++"
 
 		$NinjaPlatformFlags				"$NINJA_ARCH_FLAGS"
 
